@@ -1,0 +1,1 @@
+Kisan Grade is an AI-based smart agriculture application designed to help farmers evaluate the quality of their agricultural produce and make better farming decisions. The platform aims to simplify crop quality assessment by providing farmers with useful information, quality grading, and agricultural guidance.
